@@ -17,6 +17,7 @@ public class UserController {
     @Autowired
     CustomerRepository repo;
 
+    // returns customer by id
     @GetMapping(path = "/{id}", produces = "application/json")
     public Customer getCustomer(@PathVariable int id) {
         return repo.findById(id);
