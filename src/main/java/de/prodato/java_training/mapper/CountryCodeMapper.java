@@ -15,6 +15,7 @@ public class CountryCodeMapper {
         this.mapper = mapper;
     }
 
+    // set country code for each user
     public List<User> addCountryCode(List<User> user) {
         for(User u : user) {
             String countryCode = mapper.apply(u.getAddress().getGeo().getLat(),u.getAddress().getGeo().getLng()) ;
